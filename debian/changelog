@@ -1,3 +1,9 @@
+realtek-rtl8188eus-dkms (5.3.9~git20230921.3fae723-0parrot1) lory-updates; urgency=medium
+
+  * Import new upstream version 5.3.9~git20230921.3fae723.
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Thu, 18 Jan 2024 18:33:29 +0100
+
 realtek-rtl8188eus-dkms (5.3.9~git20230101.f8ead57-0parrot2) lory-updates; urgency=medium
 
   * Rebuild package.

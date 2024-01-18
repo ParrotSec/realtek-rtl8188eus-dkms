@@ -1,13 +1,11 @@
 Source: realtek-rtl8188eus-dkms
 Section: contrib/kernel
 Priority: optional
-Maintainer: Kali Developers <devel@kali.org>
-Uploaders: Sophie Brun <sophie@offensive-security.com>
+Maintainer: Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>
+Uploaders: Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>
 Build-Depends: debhelper-compat (= 13), dh-sequence-dkms
 Standards-Version: 4.6.2
 Homepage: https://github.com/aircrack-ng/rtl8188eus
-Vcs-Browser: https://gitlab.com/kalilinux/packages/realtek-rtl8188eus-dkms
-Vcs-Git: https://gitlab.com/kalilinux/packages/realtek-rtl8188eus-dkms.git
 
 Package: realtek-rtl8188eus-dkms
 Architecture: all
