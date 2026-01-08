@@ -11,7 +11,7 @@ fi
 
 DEB_SOURCE="$(dpkg-parsechangelog -SSource)"
 
-default_branch="$(git remote show https://github.com/aircrack-ng/rtl8188eus.git | grep 'HEAD' | sed 's/.*: v//')"
+default_branch="$(git remote show https://github.com/gglluukk/rtl8188eus.git | grep 'HEAD' | sed 's/.*: v//')"
 
 version="$(echo ${new_version} | sed 's/~git.*//')"
 
